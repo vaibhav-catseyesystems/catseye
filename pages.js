@@ -20,7 +20,7 @@ const enquire = (title, text, button, about = '') => `<section class="worth" dat
 const world = (w) => `<div class="world" data-color="${w.color}" data-bar="${w.color}" data-id="${w.id}">${art(w.art)}<div class="wrap"><h2>${w.name}</h2><p>${w.text}</p><p class="uses">${w.practices.map((id) => `<a href="#${id}">${practiceBy(id).name}</a>`).join('')}</p></div></div>`;
 
 PAGES.expertise = () => `<section class="shelf" data-bar="#ffffff"><div class="wrap two"><h1>Our expertise</h1><p class="lede">Advisory expertise combined with hands-on architecture, engineering and implementation.</p></div>
-  <div class="columns">${PRACTICES.map((p, i) => `<a href="#${p.id}" class="${i ? '' : 'open'}" style="--c:${p.color};--d:${p.deep}"><h2>${p.name}</h2><div><p>${p.line}</p><p class="go">See this practice</p></div></a>`).join('')}</div></section>
+  <div class="wrap columns">${PRACTICES.map((p) => `<a href="#${p.id}" style="--c:${p.color}"><h2>${p.name}</h2><p class="tag">${p.line}</p><p>${p.summary}</p><p class="go">See this practice</p></a>`).join('')}</div></section>
   ${enquire('Let us solve your next technology challenge.', 'Speak with our team about your AI governance, autonomous systems or cybersecurity requirements.', 'Discuss your requirement')}`;
 
 const practicePage = (p) => {
@@ -65,4 +65,4 @@ PAGES.contact = () => `<section class="top" data-bar="#ffffff"><div class="wrap 
     <p class="cta"><button class="btn ink" type="submit">${ENQUIRY.endpoint ? 'Send enquiry' : 'Prepare enquiry'}</button></p>
     ${ENQUIRY.endpoint ? '' : '<p class="dim">This form doesn’t send by itself yet. It prepares an email for you to send.</p>'}
   </form><div id="ready" tabindex="-1" hidden></div></div></section>
-  <section class="does" data-bar="#ffffff"><div class="wrap offices"><address><h2>Navi Mumbai</h2>PH 3, Labdhi CHS, Sector 8<br>Koperkhairane 400709, India<br><a href="tel:+912241231340">+91 22 4123 1340</a></address><address><h2>Georgia, USA</h2>5840 Lanier Valley Parkway<br>Sugar Hill, GA 30518<br><a href="tel:+16789408858">+1 678 940 8858</a></address><address><h2>Muscat</h2>Flat 404, Al-Asfoor Plaza<br>Al-Nadha Street, Al-Qurum, Oman<br><a href="tel:+96824572882">+968 2457 2882</a></address></div></section>`;
+  <section class="does" data-bar="#ffffff"><div class="wrap offices"><address><h2>Navi Mumbai</h2>Office No. 1603, 16th Floor, Building No. B1, Atrium B<br>Rupa Solitaire, Sector 1, Millennium Business Park<br>MIDC Industrial Area, Mahape<br>Navi Mumbai, Maharashtra 400710, India<br><a href="tel:+912241231340">+91 22 4123 1340</a></address><address><h2>Georgia, USA</h2>5840 Lanier Valley Parkway<br>Sugar Hill, GA 30518<br><a href="tel:+16789408858">+1 678 940 8858</a></address><address><h2>Tallinn, Estonia</h2>Sepapaja tn 6<br>Tallinn 15551, Estonia</address></div></section>`;

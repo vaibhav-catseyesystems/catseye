@@ -164,8 +164,6 @@
     for (const a of $$('#nav a')) { const id = a.hash.slice(1); a.toggleAttribute('data-here', id === name || (id === 'expertise' && !!practice)); }
     closeMenu();
     contact();
-    const columns = $$('.columns a');
-    for (const c of columns) for (const ev of ['pointerenter', 'focus']) c.addEventListener(ev, () => columns.forEach((x) => x.classList.toggle('open', x === c)));
     scrollTo(0, 0);
     window.heroProgress = 0;
     animate(root);
